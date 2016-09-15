@@ -1,5 +1,8 @@
 # Welcome to the vanilla-slick wiki!
 
+Compatibilité ie10+
+
+
 ## Documentation et référence pour le JavaScript vanille
 
 * http://devdocs.io/
